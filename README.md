@@ -19,8 +19,6 @@ A diretoria precisa acompanhar o desempenho de vendas e entender onde a empresa 
 | **Devoluções** | Faturamento perdido, quantidade e % de devoluções, evolução mensal, mapa por continente e taxa por marca |
 | **Tooltips** | Dicas de ferramenta personalizadas para vendas e devoluções |
 
-*(Inclua aqui os prints das 4 páginas, na pasta `prints/`.)*
-
 ## Principais números
 
 | Indicador | Valor |
